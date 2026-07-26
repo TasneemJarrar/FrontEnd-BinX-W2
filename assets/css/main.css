@@ -1,33 +1,50 @@
-*{
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-body{
-  font-family: "Inter", sans-serif;
+body {
+  font-family: "Poppins", sans-serif;
 }
 
-.LeftSide .image-wrapper{
-  height: 100dvh;
-  background-image: url(../img/side-bg.webp);
-  background-position: center;
-  background-size: cover;
-}
-
-.fs-12{
-  font-size: 12px;
-}
-
-.loginSection .fogotPasswordLink{
-  right: 5px;
-}
-
-.loginSection .devider{
+.navbar .navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+  color: #12613c;
   position: relative;
 }
 
-.loginSection .devider::before{
+.navbar .navbar-nav .nav-link.active::after {
+  content: "";
+  position: absolute;
+  width: calc(100% - 16px);
+  height: 0.5px;
+  background-color: #12613c;
+  bottom: 10px;
+  left: 9px;
+}
+
+@media screen and (max-width: 768px) {
+  
+.navbar .navbar-nav .nav-link.active::after {
+  display: none;
+}
+  
+}
+
+.loginSection .formSide {
+  max-width: 576px;
+}
+
+.loginSection .fogotPasswordLink {
+  right: 5px;
+}
+
+.loginSection .devider {
+  position: relative;
+}
+
+.loginSection .devider::before {
   content: "";
   position: absolute;
   width: 45%;
@@ -37,7 +54,7 @@ body{
   bottom: 7px;
 }
 
-.loginSection .devider::after{
+.loginSection .devider::after {
   content: "";
   position: absolute;
   width: 45%;
@@ -48,6 +65,13 @@ body{
 }
 
 .loginSection .form-check-input:checked {
-    background-color: #198754;
-    border-color: #198754;
+  background-color: #198754;
+  border-color: #198754;
+}
+
+.imageSide .image-wrapper {
+  min-height: 100dvh;
+  background-image: url(../img/side-bg.webp);
+  background-position: center;
+  background-size: cover;
 }
