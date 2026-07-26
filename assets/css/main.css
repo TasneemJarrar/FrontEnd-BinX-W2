@@ -1,0 +1,53 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: "Inter", sans-serif;
+}
+
+.LeftSide .image-wrapper{
+  height: 100dvh;
+  background-image: url(../img/side-bg.webp);
+  background-position: center;
+  background-size: cover;
+}
+
+.fs-12{
+  font-size: 12px;
+}
+
+.loginSection .fogotPasswordLink{
+  right: 5px;
+}
+
+.loginSection .devider{
+  position: relative;
+}
+
+.loginSection .devider::before{
+  content: "";
+  position: absolute;
+  width: 45%;
+  height: 0.5px;
+  background-color: rgba(33, 37, 41, 0.75);
+  left: 10px;
+  bottom: 7px;
+}
+
+.loginSection .devider::after{
+  content: "";
+  position: absolute;
+  width: 45%;
+  height: 0.5px;
+  background-color: rgba(33, 37, 41, 0.75);
+  right: 10px;
+  bottom: 7px;
+}
+
+.loginSection .form-check-input:checked {
+    background-color: #198754;
+    border-color: #198754;
+}
