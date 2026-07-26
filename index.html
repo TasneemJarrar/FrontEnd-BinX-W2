@@ -4,7 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Login Page - Log into your account.</title>
+  <meta name="description" content="Login Page - Log into your account.">
+  <link rel="shortcut icon" href="./assets/img/logo.ico" type="image/x-icon">
 
   <link rel="stylesheet" href="./assets/css/main.css">
 
@@ -21,7 +23,7 @@
 
 <body>
 
-  <nav class="navbar navbar-expand-lg shadow-sm position-sticky top-0 bg-light">
+  <nav class="navbar navbar-expand-lg shadow-sm position-sticky top-0 bg-light z-3">
     <div class="container">
       <a class="navbar-brand fs-3 fw-semibold" href="#">TJ</a>
       <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
@@ -39,10 +41,10 @@
       <div class="collapse navbar-collapse" id="navbarSupportedContent">
         <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Home</a>
+            <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#">Sign Up</a>
+            <a class="nav-link" href="./signup.html">Sign Up</a>
           </li>
         </ul>
       </div>
@@ -87,7 +89,7 @@
               <div class="devider small w-100 text-center my-4 fw-semibold"><span>or</span></div>
 
               <div class="options d-flex gap-4 flex-column">
-                <div class="signin-options d-flex gap-4 flex-column flex-md-row ">
+                <div class="signin-options d-flex gap-4 flex-column flex-md-row align-items-center justify-content-center">
                   <button type="submit"
                     class="btn btn-light fw-semibold rounded-3 d-flex justify-content-center align-items-center gap-1"><svg
                       xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 16 16">
@@ -118,7 +120,7 @@
                     </svg>
                     Sign in with Apple</button>
                 </div>
-                <span class="text-center fw-semibold small">Don't have an account? <a href="#"
+                <span class="text-center fw-semibold small">Don't have an account? <a href="./signup.html"
                     class="text-primary link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover">Sign
                     Up</a></span>
               </div>
