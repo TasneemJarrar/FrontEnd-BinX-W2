@@ -63,11 +63,14 @@
                 <p class="text-secondary">Enter your Credentials to access your account</p>
               </div>
 
-              <form>
+              <form class="needs-validation" novalidate>
                 <div class="mb-3">
                   <label for="email" class="form-label fw-semibold">Email address</label>
-                  <input type="email" class="form-control" id="email" aria-describedby="emailHelp" required>
+                  <input type="email" class="form-control is-invalid" id="email" aria-describedby="emailHelp" required>
                   <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                  <div class="invalid-feedback">
+                    Please provide a valid email.
+                  </div>
                 </div>
 
                 <div class="mb-3 position-relative">
@@ -76,6 +79,9 @@
                   <a href="#"
                     class="small text-success link-offset-2 link-offset-3-hover link-underline-success link-underline-opacity-0 link-underline-opacity-75-hover fogotPasswordLink position-absolute top-0">forgot
                     password</a>
+                  <div class="valid-feedback">
+                    Looks good!
+                  </div>
                 </div>
 
                 <div class="mb-3 form-check">
@@ -89,7 +95,8 @@
               <div class="devider small w-100 text-center my-4 fw-semibold"><span>or</span></div>
 
               <div class="options d-flex gap-4 flex-column">
-                <div class="signin-options d-flex gap-4 flex-column flex-md-row align-items-center justify-content-center">
+                <div
+                  class="signin-options d-flex gap-4 flex-column flex-md-row align-items-center justify-content-center">
                   <button type="submit"
                     class="btn btn-light fw-semibold rounded-3 d-flex justify-content-center align-items-center gap-1"><svg
                       xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 16 16">

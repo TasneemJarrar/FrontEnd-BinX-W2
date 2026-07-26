@@ -63,26 +63,39 @@
                 <p class="text-secondary">Create your account</p>
               </div>
 
-              <form>
+              <form class="needs-validation" novalidate>
                 <div class="mb-3">
                   <label for="name" class="form-label fw-semibold">Full Name</label>
                   <input type="text" class="form-control" id="name" required>
+                  <div class="invalid-feedback">
+                    Please choose a username.
+                  </div>
                 </div>
-                
+
                 <div class="mb-3">
                   <label for="email" class="form-label fw-semibold">Email address</label>
                   <input type="email" class="form-control" id="email" aria-describedby="emailHelp" required>
                   <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                  <div class="invalid-feedback">
+                    Please provide a valid email.
+                  </div>
                 </div>
 
                 <div class="mb-3 position-relative">
                   <label for="exampleInputPassword1" class="form-label fw-semibold">Password</label>
                   <input type="password" class="form-control" id="exampleInputPassword1" required>
+                  <div class="valid-feedback">
+                    Looks good!
+                  </div>
                 </div>
 
                 <div class="mb-3 form-check">
-                  <input type="checkbox" class="form-check-input" id="terms">
-                  <label class="form-check-label small" for="terms">I agree to the <a href="#" class="text-black text-decoration-underline">terms and policy</a></label>
+                  <input type="checkbox" class="form-check-input" id="terms" required>
+                  <label class="form-check-label small" for="terms">I agree to the <a href="#"
+                      class="text-black text-decoration-underline">terms and policy</a></label>
+                  <div class="invalid-feedback">
+                    You must agree before submitting.
+                  </div>
                 </div>
 
                 <button type="submit" class="btn btn-success w-100 rounded-3 fw-semibold">Sign Up</button>
@@ -91,7 +104,8 @@
               <div class="devider small w-100 text-center my-4 fw-semibold"><span>or</span></div>
 
               <div class="options d-flex gap-4 flex-column">
-                <div class="signin-options d-flex gap-4 flex-column flex-md-row align-items-center justify-content-center">
+                <div
+                  class="signin-options d-flex gap-4 flex-column flex-md-row align-items-center justify-content-center">
                   <button type="submit"
                     class="btn btn-light fw-semibold rounded-3 d-flex justify-content-center align-items-center gap-1"><svg
                       xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 16 16">
@@ -123,7 +137,8 @@
                     Sign in with Apple</button>
                 </div>
                 <span class="text-center fw-semibold small">Have an account? <a href="./index.html"
-                    class="text-primary link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover">Sign In</a></span>
+                    class="text-primary link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover">Sign
+                    In</a></span>
               </div>
             </div>
           </div>
